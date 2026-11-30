@@ -16,7 +16,7 @@ Sitio estático (HTML + CSS + JS) sobre la plantilla *Paradise*. Se publica con 
 | `index.html` | Home (hero de video + presentación) |
 | `hotel.html` | Hotel: intro, casas, espacios, tarifas y reservas |
 | `casa-principal.html`, `casa-del-aljibe.html`, `casa-de-la-vendimia.html` | Suites de cada casa |
-| `restaurant.html` | Restaurant, huerta, salón de té, reservas |
+| `restaurant.html` | Restaurant, huerta, Meriendas, reservas |
 | `carta.html` | La carta (texto fijo) |
 | `vina.html` | La viña y nuestros vinos |
 | `productos.html` | Productos para llevar (sin precios) |
@@ -68,4 +68,3 @@ js/seguimiento.js   analytics y píxeles
 data/lotes.json     lotes: posición, estado y plancheta
 img/  video/        recursos de la plantilla y logos
 ```
- 
